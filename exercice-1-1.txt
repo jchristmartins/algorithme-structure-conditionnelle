@@ -1,0 +1,21 @@
+Algorithme           comparaison;
+Var: 
+   a,b : réels;
+Debut
+     Afficher "Veuillez entrer un réel";
+     Saisir a;
+     Affichez "Veuillez entrer un réel";
+     Saisir b;
+
+     Si a>b alors:
+     Afficher a, "est le plus grand";
+     FinSi
+
+     Si b>a alors:
+     Afficher b, "est le plus grand"
+     FinSi
+
+     Si a=b alors:
+     Afficher "il n'y a pas de plus grand"
+     FinSi
+Fin
