@@ -1,0 +1,15 @@
+Algorithme        afficher_messege;
+Var:
+     annee, age : Entier;
+Début
+    Écrire "Entrez l'année de naissance : ";
+    Lire annee;
+    age ← 2026 - annee;
+    Si age < 0 ALORS:
+        Écrire "Année invalide !";
+    Sinon Si age < 10 ALORS:
+        Écrire "Vous êtes un enfant de moins de 10 ans !";
+    Sinon
+        Écrire "Vous avez 10 ans ou plus.";
+    FinSi
+Fin
