@@ -1,0 +1,17 @@
+Algorithme             valeur_absolue;
+Var: 
+    A, B, diff : Réel;
+Début
+    Écrire "Entrez la valeur de A : ";
+    Lire A;
+    Écrire "Entrez la valeur de B : ";
+    Lire B;
+
+    diff ← A - B;
+
+    Si diff < 0 alors:
+        diff ← -diff;
+    FinSi;
+
+    Écrire "La valeur absolue de la différence est : ", diff;
+Fin
