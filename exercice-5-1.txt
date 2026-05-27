@@ -1,0 +1,17 @@
+Algorithme                    robot;
+Var: 
+       couleur : Chaîne caractère;
+Début
+    Écrire "Entrez la couleur du feu (rouge/orange/vert) : ";
+    Lire couleur;
+
+    Si couleur = "rouge" alors;
+        Écrire "Action : S'ARRÊTER";
+    Sinon Si couleur = "orange" alors;
+        Écrire "Action : RALENTIR";
+    Sinon Si couleur = "vert" alors;
+        Écrire "Action : PASSER";
+    Sinon
+        Écrire "Couleur invalide !";
+    FinSi
+Fin
